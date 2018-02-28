@@ -1,11 +1,10 @@
-# Sorting Algorithms
-
 #### Contents:
 
 - [Bubble Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#bubble-sort)  
 - [Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#insertion-sort)  
 - [Selection Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#selection-sort)
 
+##### Jump to [Sorting Algorithms Folder](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms)   
 
 ### [Bubble Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#bubble-sort)
 
