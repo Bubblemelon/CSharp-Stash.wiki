@@ -2,12 +2,12 @@
 
 #### Contents:
 
-- [Bubble Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#bubble)  
-- [Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#insertion)  
-- [Selection Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#selection)
+- [Bubble Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#bubble-sort)  
+- [Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#insertion-sort)  
+- [Selection Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#selection-sort)
 
 
-### :o: [Bubble Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#bubble)
+### :o: [Bubble Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#bubble-sort)
 
 <table style="width:100%">
   <tr>
@@ -40,7 +40,7 @@
   </tr>
 </table>
 
-### :o: [Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#insertion)  
+### :o: [Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#insertion-sort)  
 
 <table style="width:100%">
   <tr>
@@ -109,7 +109,7 @@
     </td>
 </table>
 
-### :o: [Selection Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#selection)  
+### :o: [Selection Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#selection-sort)  
 
 <table style="width:100%">
   <tr>
