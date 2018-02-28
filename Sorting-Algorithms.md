@@ -3,7 +3,7 @@
 #### Contents:
 
 - [Bubble Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#bubble-sort)  
-- [Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#:o:-insertion-sort)  
+- [Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#insertion-sort)  
 - [Selection Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#selection-sort)
 
 
@@ -40,7 +40,7 @@
   </tr>
 </table>
 
-###:o:[Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#:o:-insertion-sort)  
+###[Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#insertion-sort)  
 
 <table style="width:100%">
   <tr>
