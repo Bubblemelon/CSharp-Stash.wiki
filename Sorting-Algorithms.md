@@ -131,11 +131,3 @@
     </td>
   </tr>
 </table>
-
-## Complementing Classes  
-
-### :hourglass: [executiontimer.cs](https://github.com/Bubblemelon/algorithms/blob/master/Sorting%20Algorithms/executiontimer.cs)  
-
-### :floppy_disk: [IO.cs]()  
-
-### :school_satchel: [RandomNum.cs]()  
