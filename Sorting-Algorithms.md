@@ -7,7 +7,7 @@
 - [Selection Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#selection-sort)
 
 
-### :o: [Bubble Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#bubble-sort)
+### [Bubble Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#bubble-sort)
 
 <table style="width:100%">
   <tr>
@@ -109,7 +109,7 @@
     </td>
 </table>
 
-### :o: [Selection Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#selection-sort)  
+### [Selection Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#selection-sort)  
 
 <table style="width:100%">
   <tr>
