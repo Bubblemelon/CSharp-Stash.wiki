@@ -1,19 +1,25 @@
-## Complementing Classes  
+#### Contents:
+- [Execution Timer](https://github.com/Bubblemelon/algorithms/wiki/Complementing-Classes#execution-timer)  
+- [Input and Output](https://github.com/Bubblemelon/algorithms/wiki/Complementing-Classes#input-and-output)  
+- [Operations Timer](https://github.com/Bubblemelon/algorithms/wiki/Complementing-Classes#operations-timer)  
+- [RandomNum](https://github.com/Bubblemelon/algorithms/wiki/Complementing-Classes#randomnum)  
 
-### [executiontimer.cs]() 
+##### Jump to [Complementing Classes Folder](https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/)   
 
-Link to [ExecutionTimer.cs](https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/ExecutionTimer.cs) file. 
+### [Execution Timer](https://github.com/Bubblemelon/algorithms/wiki/Complementing-Classes#execution-timer) 
 
-### [IO.cs]()  
+Link to [ExecutionTimer.cs](https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/ExecutionTimer.cs) file.  
 
-Link to [IO.cs](https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/IO.cs) file. 
+### [Input and Output](https://github.com/Bubblemelon/algorithms/wiki/Complementing-Classes#input-and-output)  
 
-Link to [IOtest.cs]( https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/IOtest.cs) file.
+Link to [IO.cs](https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/IO.cs) file.  
 
-### [OperationsTimer.cs]()
+Link to [IOtest.cs](https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/IOtest.cs) file.  
 
-Link to [OperationsTimer.cs](https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/OperationsTimer.cs) file.
+### [Operations Timer](https://github.com/Bubblemelon/algorithms/wiki/Complementing-Classes#operations-timer)  
 
-### [RandomNum.cs]()  
+Link to [OperationsTimer.cs](https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/OperationsTimer.cs) file.  
 
-Link to [RandomNum.cs](https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/RandomNum.cs) file.
+### [RandomNum](https://github.com/Bubblemelon/algorithms/wiki/Complementing-Classes#randomnum)  
+
+Link to [RandomNum.cs](https://github.com/Bubblemelon/algorithms/blob/master/Complementing%20Classes/RandomNum.cs) file.  
