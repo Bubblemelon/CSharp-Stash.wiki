@@ -40,7 +40,7 @@
   </tr>
 </table>
 
-### [Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#insertion-sort)  
+:o: ### [Insertion Sort](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#insertion-sort)  
 
 <table style="width:100%">
   <tr>
