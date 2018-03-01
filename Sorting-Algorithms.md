@@ -17,7 +17,7 @@
     <td rowspan="2" nowrap><code>bubblesorting( int[] numbers )</code></td>
     <td align="left">
         This function takes an array of unsorted integers.
-        Returns a sorted array in ascending order.
+        Prints the sorted array in ascending order.
         <br/>
         <br/>
         For a descending order refer to <a href="https://github.com/Bubblemelon/Ruby-Stuff/blob/master/ruby%20practice/bubblesort.rb">bubblesort.rb</a>
@@ -50,7 +50,7 @@
     <td align="left">
         This function takes an array of unsorted integers.
         <br/>
-        Returns a sorted array in ascending order.
+        Prints the sorted array in ascending order.
         <br/>
         <br/>
         <i>This is the <a href="https://www.geeksforgeeks.org/insertion-sort/">commonly accepted implementation</a>.</i>
@@ -82,7 +82,7 @@
   <tr>
     <td rowspan="2" nowrap><code>insertsort( int[] numbers )</code></td>
     <td align="left">
-        Same purpose as <code>insertsort1( int[] numbers )</code>. However this returns the sorted sequence as an <code> int[]<\code> array by converted the ArrayList. 
+        Same purpose as <code>insertsort1( int[] numbers )</code>. However this returns the sorted sequence as an <code>int[]<\code> array by converting the ArrayList. 
         <br/>
         <br/>
         <i>This is of my own implementation that uses an ArrayList, with the following functions <a href="https://msdn.microsoft.com/en-us/library/system.collections.arraylist.insert(v=vs.110).aspx"><code>Insert()</code></a> and <a href="https://msdn.microsoft.com/en-us/library/system.collections.arraylist.removeat(v=vs.110).aspx"><code>RemoveAt()</code></a>.This way seems more coherent with the video listed below.</i>
