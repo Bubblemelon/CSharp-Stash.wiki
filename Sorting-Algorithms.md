@@ -127,7 +127,7 @@
       Prints the sorted array in ascending order.
       <br/>
       <br/>
-      The simplest among the ones [listed here](https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#contents).
+      The simplest among the ones <a href="https://github.com/Bubblemelon/algorithms/wiki/Sorting-Algorithms#contents">listed here</a>.
     </td>
   </tr>
   <tr>
