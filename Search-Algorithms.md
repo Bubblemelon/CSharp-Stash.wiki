@@ -13,7 +13,7 @@
   </tr>
   <tr>
     <td rowspan="2" nowrap>
-      <code>public int binarysearch( int[] array, int query )</code>
+      <code>binarysearch( int[] array, int query )</code>
     </td>
     <td align="left">
       Takes an array (search source) and an integer (query subject, also known as the search term).
@@ -58,7 +58,7 @@
   </tr>
   <tr>
     <td rowspan="2" nowrap>
-      <code>public int linearsearch( int[] array, int query )</code>
+      <code>linearsearch( int[] array, int query )</code>
     </td>
     <td align="left">
       Takes an array (the search source) and an integer (query subject).
