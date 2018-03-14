@@ -98,37 +98,22 @@ Nodes with NO children (also known as leaf nodes): H I J F G
       3. Nodes from this class can have an arbitrary number of children.
       <br/>
       4. This class contains a NodeList instance, which represents the node's children.
+      <br/>
     </td>
   </tr>
   <tr>
     <td rowspan="2" nowrap><code>bubblesorting( int[] numbers )</code></td>
     <td align="left">
-        This function takes an array of unsorted integers.  
-        <br/>
-        Prints the sorted array in ascending order.
-        <br/>
-        <br/>
-        For a descending order refer to <a href="https://github.com/Bubblemelon/Ruby-Stuff/blob/master/ruby%20practice/bubblesort.rb">bubblesort.rb</a>
     </td>
   </tr>
   <tr>
     <td>
-    <b>The Recipe:</b>
-    <br/>
-    <br/>
-    This algorithm compares two elements at a time (index[0] is compared with index[1] and then index[1] is compared with index[2] and so forth) as it moves to the end of the array.
-    <br/>
-    <br/>
-    The smaller element is moved the left side of the larger element (swaps places). This keeps iterating until there are no more swaps.
-    <br/>
-    <br/>
-    <a href="https://www.youtube.com/watch?v=HJynyWnpf-o">Bubble Sort Video</a>
     </td>
   </tr>
 </table>
 
-Reference:   
-[Part 3: Binary Trees & BTS(s)] (https://msdn.microsoft.com/en-us/library/ms379572(v=vs.80).aspx)  
+**References**:   
+[Part 3: Binary Trees & BTS(s)](https://msdn.microsoft.com/en-us/library/ms379572(v=vs.80).aspx)  
 
 -----
 ### [Enums](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#enums)
