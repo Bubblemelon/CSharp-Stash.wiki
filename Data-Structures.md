@@ -72,17 +72,18 @@ Nodes with 2 children (the maximum number of children): A B C D
 Nodes with 1 child: E
 
 Nodes with NO children (also known as leaf nodes): H I J F G
-
 ```
+
+#### About the Files:
 
 <table style="width:100%">
   <tr>
-    <td colspan="2" align="center"><code><a href="">Node<T></a></code> Class
+    <td colspan="2" align="center"><code><a href="https://github.com/Bubblemelon/CSharp-Stash/blob/master/Data%20Structures/Trees/Node.cs">Node<T></a></code> Class
     </td>
   </tr>
   <tr>
     <td colspan="2" align="left">  
-      A base Node class that can be extended to meet the needs of a binary tree
+      A base class that can be extended to meet the needs of a binary tree
       node through inheritance.
       <br/>
       In other words, this class creates Nodes that are not specific to Binary Tree Nodes.
@@ -91,9 +92,12 @@ Nodes with NO children (also known as leaf nodes): H I J F G
       More about this class:
       <br/>
       1. A Generic class, allows during develop-time the type of data to store in the node.
-      2. Represents a node in a general tree.
-      3. Nodes can have an arbitrary number of children.
-      4. Contains a NodeList instance, which represents the node's children.
+      <br/>
+      2. Made to represent a node in a general tree.
+      <br/>
+      3. Nodes from this class can have an arbitrary number of children.
+      <br/>
+      4. This class contains a NodeList instance, which represents the node's children.
     </td>
   </tr>
   <tr>
