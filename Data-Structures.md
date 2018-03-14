@@ -4,7 +4,7 @@
 - [Binary Trees](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#binary-trees)     
 - [Enums](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#enums)  
 - [Hash Tables](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#hash-tables)    
-- [Structs](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#structs) 
+- [Structs](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#structs)
 
 ### [Arrays](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#arrays)  
 
@@ -27,7 +27,7 @@
 🌱 **Tree's root** (simply the root): The single node that contains no parent i.e. the bottom of the tree, which starts from the top because it is upside down.  
 
 👥 **Children Nodes**: Nodes that appear immediately beneath a node itself.
-  
+
 👤**Parent Node**: The node immediately above it. A tree's root is the single node that contains no parent.  
 
 <br/>
@@ -44,7 +44,7 @@ Root Node: A
 Leaf Nodes: H I J F G
 
 Number of Nodes: 10
-``` 
+```
 **\*Internal Nodes**: are nodes that have one or two children, **except the root**.
 
 <br/>
@@ -67,22 +67,33 @@ Notice that a node doesn't need to have both a left child and right child:
 ```
 Number of node children allowed: 0 <= child <= 2
 
-Nodes with 2 children (the maximum number of children): A B C D 
+Nodes with 2 children (the maximum number of children): A B C D
 
 Nodes with 1 child: E
 
-Nodes with NO children (also known as leaf nodes): H I J F G 
+Nodes with NO children (also known as leaf nodes): H I J F G
 
 ```
 
-### [Enums](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#enums) 
+### [Enums](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#enums)
 
 -----
-### [Hash Tables](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#hash-tables) 
+### [Hash Tables](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#hash-tables)
 
-A data structure which implements an associative array abstract data type, a structure that can map keys to values 
+`A data structure which implements an associative array abstract data type, a structure that can map keys to values e.g. like an ArrayList.`  
 
-### [Structs](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#structs) 
+Hash indices are computed from a hash function.  
 
+.NET Framework Base Class Library includes an implementation of a hash table in the Hashtable class.  
 
+**To Add an Item onto the Hash Table:**  
 
+(1) Provide the index at which the item will be stored. (The Unique Key)
+(2) Provide the item. (The Value)
+(3) Both Key and Value can be any type
+
+**To Retrieve an Item from the Hash Table:**  
+
+Index the Hash Table by the key, just like indexing an array by an ordinal value.
+
+### [Structs](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#structs)
