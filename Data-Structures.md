@@ -43,6 +43,7 @@ Internal Nodes: D B E C
 
 Leaf Nodes: H I J F G
 ``` 
+<br/>
 0️⃣1️⃣🌳 Binary Tree:
 
 A special kind of tree, one in where all nodes have [at most] two children.   
