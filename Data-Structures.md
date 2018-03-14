@@ -14,7 +14,7 @@
 
 🌳Trees:  
 
-     Composed of a collection of nodes, where each node has some associated data and a set of children.
+`Composed of a collection of nodes, where each node has some associated data and a set of children.`
 
 
 **Properties of all Trees:**
@@ -39,10 +39,14 @@
 ```
 Root Node: A
 
-Internal Nodes: D B E C
+*Internal Nodes: D B E C
 
 Leaf Nodes: H I J F G
+
+Number of Nodes: 10
 ``` 
+**\*Internal Nodes**: are nodes that have one or two children, **except the root**.
+
 <br/>
 0️⃣1️⃣🌳 Binary Tree:
 
@@ -50,9 +54,33 @@ A special kind of tree, one in where all nodes have [at most] two children.
 
 For any given node in a binary tree, the _first child_ is referred to as the **left child**, while the _second child_ is referred to as the **right child**.
 
+```
+Node B's Left Child is: D (1st Child)
+
+Node B's Right Child is: E (2nd Child)
+```
+
+Notice that a node doesn't need to have both a left child and right child:
+1. Nodes can have one child
+2. Nodes can have no children
+
+```
+Number of node children allowed: 0 <= child <= 2
+
+Nodes with 2 children (the maximum number of children): A B C D 
+
+Nodes with 1 child: E
+
+Nodes with NO children (also known as leaf nodes): H I J F G 
+
+```
+
 ### [Enums](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#enums) 
 
-### [Hash Tables](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#hash-tables)  
+-----
+### [Hash Tables](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#hash-tables) 
+
+A data structure which implements an associative array abstract data type, a structure that can map keys to values 
 
 ### [Structs](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#structs) 
 
