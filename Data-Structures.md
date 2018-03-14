@@ -79,6 +79,8 @@ Nodes with NO children (also known as leaf nodes): H I J F G
   <tr>
     <td colspan="2" align="center"><code><a href="">Node<T></a></code> Class
     </td>
+  </tr>
+  <tr>
     <td colspan="2" align="left">  
       A base Node class that can be extended to meet the needs of a binary tree
       node through inheritance.
