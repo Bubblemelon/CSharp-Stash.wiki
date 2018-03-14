@@ -88,12 +88,12 @@ Hash indices are computed from a hash function.
 
 **To Add an Item onto the Hash Table:**  
 
-(1) Provide the index at which the item will be stored. (The Unique Key)
-(2) Provide the item. (The Value)
-(3) Both Key and Value can be any type
+1. Provide the index at which the item will be stored. (The Unique Key)  
+2. Provide the item. (The Value)  
+3. Both Key and Value can be any type.  
 
 **To Retrieve an Item from the Hash Table:**  
 
-Index the Hash Table by the key, just like indexing an array by an ordinal value.
+Index the Hash Table by the key, just like indexing an array by an ordinal value.  
 
 ### [Structs](https://github.com/Bubblemelon/algorithms/wiki/Data-Structures#structs)
