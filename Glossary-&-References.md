@@ -8,7 +8,7 @@ explanations in my words with the help of these sources.
 
 # [A](https://github.com/Bubblemelon/CSharp-Stash/wiki/Glossary-&-References#a)
 
-[Acessibility Modifiers](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/access-modifiers)  
+[Acessibility Modifiers](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/access-modifiers)    
 [Accessibility relating to Structs](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers)    
 
 [Acessibility Domain](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/accessibility-domain)    
