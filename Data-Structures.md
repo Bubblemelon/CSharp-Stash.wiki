@@ -99,6 +99,7 @@ Nodes with NO children (also known as leaf nodes): H I J F G
       <br/>
       4. This class contains a NodeList instance, which represents the node's children.
       <br/>
+      <br/>
     </td>
   </tr>
   <tr>
